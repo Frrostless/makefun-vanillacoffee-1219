@@ -1,13 +1,13 @@
-"""Vanilla coffee room scent entry, final set v2: dry layered jar method."""
+"""Vanilla coffee room scent entry, final set v3: simmer pot method."""
 
 import os
 
-ENTRY = """3-Layer Vanilla Coffee Jar for 1 Room
-You need: 80g whole coffee beans, 20g vanilla sugar, 5g dried orange peel, 1 wide glass jar (250ml).
-1) Layer half the beans, then vanilla sugar, then orange peel, then remaining beans.
-2) Leave the jar open where air moves gently; stir the top layer every 2 days.
-3) Refresh with 10g fresh beans weekly; replace fully after 4 weeks.
-Scent: roasted coffee softened by creamy vanilla, orange lifting the top so it reads luxe, not bitter. Room scent only: do not eat or apply to skin, keep from children and pets."""
+ENTRY = """20-Minute Vanilla Coffee Simmer Pot
+You need: 500ml water, 30g ground coffee, 1 vanilla pod split lengthwise, 5g brown sugar, 1 cinnamon stick, 3g cocoa powder.
+1) Add everything to a small pan; bring just to a simmer, never a rolling boil.
+2) Keep on the lowest heat 20 min, topping up with 100ml hot water at minute 10.
+3) Turn off, leave the pan uncovered; re-simmer once the next day, then discard.
+Scent: warm cafe steam, vanilla rounding the coffee, cocoa and cinnamon adding patisserie depth. Room scent only: never leave unattended, keep from children and pets, do not drink."""
 
 
 def main():
