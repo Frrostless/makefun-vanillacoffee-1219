@@ -1,13 +1,13 @@
-"""Vanilla coffee room scent entry, final set v3: simmer pot method."""
+"""Vanilla coffee room scent entry, final set v4: wax melt method."""
 
 import os
 
-ENTRY = """20-Minute Vanilla Coffee Simmer Pot
-You need: 500ml water, 30g ground coffee, 1 vanilla pod split lengthwise, 5g brown sugar, 1 cinnamon stick, 3g cocoa powder.
-1) Add everything to a small pan; bring just to a simmer, never a rolling boil.
-2) Keep on the lowest heat 20 min, topping up with 100ml hot water at minute 10.
-3) Turn off, leave the pan uncovered; re-simmer once the next day, then discard.
-Scent: warm cafe steam, vanilla rounding the coffee, cocoa and cinnamon adding patisserie depth. Room scent only: never leave unattended, keep from children and pets, do not drink."""
+ENTRY = """6 Vanilla Coffee Wax Melts
+You need: 100g soy wax flakes, 8g finely ground coffee, 4g vanilla sugar, 2g cocoa powder, silicone mould.
+1) Melt wax in a heatproof jug set in hot water; stir until fully liquid.
+2) Off the heat, stir in coffee, vanilla sugar and cocoa for 30 seconds.
+3) Pour into 6 moulds, cool 2 hours, unmould; melt 1 cube in an electric warmer per use.
+Scent: creamy vanilla over dark roast, cocoa smoothing the edges like a hotel lobby. Room scent only: never apply to skin, keep hot wax from children and pets, never leave a warmer unattended."""
 
 
 def main():
